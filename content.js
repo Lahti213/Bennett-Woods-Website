@@ -62,6 +62,7 @@ window.BW = {
             place: "Bennett Woods",
             text: "Bring your best pot of chili or just bring an appetite. Hosted by the Garden Club."
         },
+        /* Hidden until next season: remove this line and the closing mark below to bring it back.
         {
             date: "",
             time: "",
@@ -69,6 +70,7 @@ window.BW = {
             place: "Bennett Woods",
             text: "Make a fresh holiday wreath with neighbors. Materials and know-how provided by the Garden Club."
         },
+        */
         {
             date: "",
             time: "",

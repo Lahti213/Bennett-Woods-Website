@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Bennett Woods | A Neighborhood of 300+ Homes in Smyrna, GA</title>
-<meta name="description" content="Bennett Woods is a walkable, tree-lined neighborhood of 300+ homes between Concord Road and North Cooper Lake Road in Smyrna, Georgia, zoned for King Springs Elementary and 15 minutes from downtown Atlanta.">
+<meta name="description" content="The neighborhood website for Bennett Woods in Smyrna, Georgia: 300+ homes near Concord Road, with local schools, parks, events and a map.">
 <link rel="canonical" href="https://bennettwoodssmyrna.com/">
 <meta name="theme-color" content="#1a3a2e">
 
@@ -13,14 +13,14 @@
 <meta property="og:site_name" content="Bennett Woods">
 <meta property="og:url" content="https://bennettwoodssmyrna.com/">
 <meta property="og:title" content="Bennett Woods | Smyrna, Georgia">
-<meta property="og:description" content="Over 300 homes between Concord Road and North Cooper Lake Road. Top-rated schools, parks, trails, and just 15 minutes from downtown Atlanta.">
+<meta property="og:description" content="Over 300 homes between Concord Road and North Cooper Lake Road. A highly rated elementary school, parks and trails, about 25 minutes from downtown Atlanta.">
 <meta property="og:image" content="https://bennettwoodssmyrna.com/og-image.jpg">
 <meta property="og:image:width" content="1555">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Bennett Woods: Smyrna's Premier Neighborhood">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Bennett Woods | Smyrna, Georgia">
-<meta name="twitter:description" content="Over 300 homes between Concord Road and North Cooper Lake Road. Top-rated schools, parks, trails, and just 15 minutes from downtown Atlanta.">
+<meta name="twitter:description" content="Over 300 homes between Concord Road and North Cooper Lake Road. A highly rated elementary school, parks and trails, about 25 minutes from downtown Atlanta.">
 <meta name="twitter:image" content="https://bennettwoodssmyrna.com/og-image.jpg">
 
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -33,11 +33,43 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Place",
-  "name": "Bennett Woods",
-  "description": "A neighborhood of over 300 homes between Concord Road and North Cooper Lake Road in Smyrna, Georgia.",
-  "url": "https://bennettwoodssmyrna.com/",
-  "address": { "@type": "PostalAddress", "addressLocality": "Smyrna", "addressRegion": "GA", "addressCountry": "US" }
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://bennettwoodssmyrna.com/#website",
+      "name": "Bennett Woods",
+      "alternateName": [
+        "Bennett Woods Smyrna",
+        "bennettwoodssmyrna.com"
+      ],
+      "url": "https://bennettwoodssmyrna.com/",
+      "about": {
+        "@id": "https://bennettwoodssmyrna.com/#place"
+      }
+    },
+    {
+      "@type": "Place",
+      "@id": "https://bennettwoodssmyrna.com/#place",
+      "name": "Bennett Woods",
+      "description": "A neighborhood of over 300 homes between Concord Road and North Cooper Lake Road in Smyrna, Georgia.",
+      "url": "https://bennettwoodssmyrna.com/",
+      "image": "https://bennettwoodssmyrna.com/og-image.jpg",
+      "hasMap": "https://bennettwoodssmyrna.com/map.html",
+      "subjectOf": "https://www.smyrnaga.gov/your-city/neighborhoods",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Smyrna",
+        "addressRegion": "GA",
+        "postalCode": "30082",
+        "addressCountry": "US"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "name": "Smyrna, Georgia",
+        "sameAs": "https://en.wikipedia.org/wiki/Smyrna,_Georgia"
+      }
+    }
+  ]
 }
 </script>
 </head>
@@ -75,6 +107,7 @@
                 <li><a href="#safety">Safety</a></li>
                 <li><a href="#map">Map</a></li>
                 <li><a href="#happenings">News &amp; Events</a></li>
+                <li><a href="moving.html">Moving Here</a></li>
                 <li><a href="welcome.html">New Neighbors</a></li>
                 <li><a href="#contact" class="nav-cta">Get in touch</a></li>
             </ul>
@@ -90,7 +123,7 @@
         <div class="hero-inner">
             <p class="eyebrow">Smyrna, Georgia</p>
             <h1>Bennett Woods</h1>
-            <p class="hero-lead">Over 300 homes on tree-lined streets between Concord Road and North Cooper Lake Road, with friendly neighbors, great schools, and downtown Atlanta just 15 minutes away.</p>
+            <p class="hero-lead">Over 300 homes on tree-lined streets between Concord Road and North Cooper Lake Road, with friendly neighbors, great schools, and downtown Atlanta about 25 minutes away.</p>
             <div class="hero-actions">
                 <a href="#map" class="btn btn-primary"><svg aria-hidden="true"><use href="#i-map"/></svg>Explore the map</a>
                 <a href="#about" class="btn btn-ghost">Why neighbors love it</a>
@@ -108,8 +141,8 @@
     <div class="container">
         <div class="facts-grid">
             <div class="fact"><strong>300+</strong><span>Homes</span></div>
-            <div class="fact"><strong>15 min</strong><span>To downtown Atlanta</span></div>
-            <div class="fact"><strong>5 min</strong><span>To I-285</span></div>
+            <div class="fact"><strong>25 min</strong><span>To downtown Atlanta</span></div>
+            <div class="fact"><strong>10 min</strong><span>To I-285</span></div>
             <div class="fact"><strong>A</strong><span>Niche grade, King Springs</span></div>
             <div class="fact"><strong>3</strong><span>Native-planted entrances</span></div>
         </div>
@@ -152,8 +185,8 @@
             </article>
             <article class="card reveal">
                 <span class="icon"><svg aria-hidden="true"><use href="#i-heart"/></svg></span>
-                <h3>Great for families</h3>
-                <p>Strong schools and homes priced within reach for first-time buyers, young professionals, and growing families.</p>
+                <h3>Easy to get involved</h3>
+                <p>Garden Club events, evening walks and neighborhood projects make it simple to meet people. <a href="moving.html">Thinking of moving here?</a></p>
             </article>
         </div>
     </div>
@@ -169,9 +202,9 @@
                     <h2>A neighborhood made for living</h2>
                 </div>
                 <div class="prose">
-                    <p>One of the best things about Bennett Woods is how <strong>walkable and friendly</strong> it is. Any time of day you'll see neighbors walking dogs, kids riding bikes, and families cruising by in golf carts. The golf cart culture here is real, and it adds to the relaxed feel of the place.</p>
-                    <p>Evening walks are a neighborhood tradition. Whether you're out with the dog, pushing a stroller, or just enjoying the shade, you'll run into friendly faces. It's the kind of place where kids play together and everyone looks out for each other.</p>
-                    <p>Many residents are first-time buyers and young professionals who found what they were looking for here: <strong>safe streets, great schools, friendly neighbors, and home prices</strong> that leave room to invest in the future.</p>
+                    <p>One of the best things about Bennett Woods is how <strong>walkable and friendly</strong> it is. Any time of day you'll see neighbors walking dogs, riding bikes, and cruising by in golf carts. The golf cart culture here is real, and it adds to the relaxed feel of the place.</p>
+                    <p>Evening walks are a neighborhood tradition. Whether you're out with the dog, pushing a stroller, or just enjoying the shade, you'll run into friendly faces. It's the kind of place where neighbors look out for each other.</p>
+                    <p>There is a lot to like: <strong>shady streets, a highly rated elementary school, friendly faces, and an easy trip</strong> to parks, trails and downtown Smyrna.</p>
                 </div>
                 <aside class="panel reveal" style="margin-top:2.5rem">
                     <p class="eyebrow" style="color:var(--clay-dark);margin-bottom:.5rem">Coming to Smyrna</p>
@@ -262,7 +295,7 @@
         <div class="section-head">
             <p class="eyebrow">Safety</p>
             <h2>Served by Smyrna's own first responders</h2>
-            <p>Bennett Woods is one of Smyrna's safest communities. It's inside the City of Smyrna, which runs its own police and fire departments, so help is close by.</p>
+            <p>Bennett Woods is inside the City of Smyrna, which runs its own police and fire departments, so help is close by.</p>
         </div>
         <div class="card-grid">
             <article class="dark-card reveal">
@@ -273,7 +306,7 @@
             <article class="dark-card reveal">
                 <span class="icon"><svg aria-hidden="true"><use href="#i-badge"/></svg></span>
                 <h3>Smyrna Police Department</h3>
-                <p>Officers patrol the neighborhood and practice community policing. Keep porch lights on in the evening and report anything suspicious; neighbors working together keep Bennett Woods safe.</p>
+                <p>Officers patrol the neighborhood and practice community policing. Keep porch lights on in the evening and report anything suspicious; neighbors help by looking out for one another.</p>
             </article>
         </div>
         <div class="numbers">
@@ -404,6 +437,7 @@
                     <li><a href="#about">About</a></li>
                     <li><a href="#life">Life here</a></li>
                     <li><a href="#schools">Schools</a></li>
+                    <li><a href="moving.html">Thinking of moving here?</a></li>
                     <li><a href="welcome.html">New neighbor guide</a></li>
                     <li><a href="map.html">Full map</a></li>
                     <li><a href="#contact">Contact</a></li>
