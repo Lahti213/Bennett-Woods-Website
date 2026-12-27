@@ -20,7 +20,7 @@
         document.addEventListener('keydown', function (e) {
             if (e.key === 'Escape') setMenu(false);
         });
-        window.matchMedia('(min-width: 901px)').addEventListener('change', function (mq) {
+        window.matchMedia('(min-width: 1201px)').addEventListener('change', function (mq) {
             if (mq.matches) setMenu(false);
         });
     }
